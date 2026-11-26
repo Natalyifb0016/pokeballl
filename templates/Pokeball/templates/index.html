@@ -1,0 +1,42 @@
+<html>
+    <head>
+      <style>
+        .grid{
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 20px;
+        }
+        .cartao{
+          position: relative;
+          display:flex;
+          align-items: center;
+          border: 1px solid gray;
+          gap: 30px;
+          border-radius: 5px;
+          padding: 5px;
+          font-family: 'segoe UI';
+          color: red
+
+        }
+
+        h2{
+          position: absolute;
+          top: 0px;
+          margin: 0px;
+          right:0px
+
+        }
+      </style>
+    </head>
+      <body>
+            <div class="grid">
+        {% for item in numeros %}
+            <div class="cartao">
+                 <img src= "{{imagens[loop.index0]}}">
+                 <h1>{{nomes[loop.index0]}}</h1>
+                 <h2>#{{numeros[loop.index0]}}</h2>
+             </div>
+        {% endfor %}
+             </div>
+      </body>
+</html>
